@@ -1,4 +1,4 @@
-Welcome to the Control-Systems-of-Launch wiki!
+Welcome to the Critical-System-for-Rocket-Launch wiki!
 
 Este projeto buscar controlar o lançamento de foguetes no CVT-E do CLBI.
 
